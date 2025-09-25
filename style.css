@@ -1,0 +1,214 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main-cont{
+    width: 100%;
+    /* height: 100vh; */
+    /* background-color: steelblue; */
+    display: flex;
+}
+
+.nav{
+    width: 35%;
+    height: 100%;
+    background-color: #022152;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.fav{
+    width: 65%;
+    /* height: 100%; */
+    margin-left: 35%;
+}
+
+.heading-1{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head{
+    color: white;
+}
+
+ul{
+    height: 80%;
+}
+
+.li-item{   
+    list-style: none;
+    padding: 10px;
+}
+
+.my-li{
+    background-color: dodgerblue;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.my-icon{
+    color: white;
+}
+
+.prof-cont{
+    height: 10%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile{
+    width: 30px;
+    height: 30px;
+    border-radius: 100px;
+}
+
+.prof-name{
+    color: white;
+    padding-left: 10px;
+}
+
+
+
+
+.heading{
+    color: #022152;
+    font-size: 25px;
+    padding-left: 10px;
+    padding-top: 22px;
+}
+
+.car-div{
+    padding: 10px;
+}
+
+.cont{
+    margin-top: 5px;
+}
+
+.p-1{
+    color: #022152;
+}
+
+.img{
+    width: 105px;
+    height: 100px;
+    border-radius: 20px;
+    border: 1px solid;
+}
+
+.container-1, .container-2{
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-2{
+    margin-top: 5px;
+}
+
+.container-3{
+    display: none;
+}
+
+
+
+
+
+@media (min-width:1024px) {
+
+    .main-cont{
+        width: 100%;
+        display: flex;
+    }
+    
+    .nav{
+        width: 15%;
+        height: 100%;
+        background-color: #022152;
+        position: fixed;
+        left: 0;
+        top: 0;
+    }
+    
+    .fav{
+        width: 85%;
+        /* height: 100%; */
+        margin-left: 15%;
+    }
+    
+    .heading-1{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding-left: 15px;
+        font-size: 25px;
+    }
+
+    li{
+        font-size: 20px;
+    }
+
+    a{
+        margin-left: 10px;
+    }
+
+    .prof-cont{
+        padding-left: 15px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        font-size: 25px;
+    }
+
+    .profile{
+        width: 40px;
+        height: 40px;
+        border-radius: 100px;
+    }
+
+    .heading{
+        font-size: 35px;
+    }
+
+    .car-div{
+        margin-top: 20px;
+    }
+
+    .p-1{
+        font-size: 22px;
+    }
+
+    .img{
+        width: 180px;
+        height: 180px;
+        border-radius: 20px;
+        border: 1px solid;
+    }
+
+    .cont{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .c1{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        margin: 0;
+    }
+
+    .i1{
+        margin-left: 34px;
+    }
+}
